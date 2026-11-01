@@ -79,6 +79,26 @@
       "mindfit_mfs": 29,
       "acqua_media_l": 2.3,
       "compliance_vitamine_pct": 96
+    },
+    {
+      "mese": "Ottobre 2026",
+      "score_olistico": 82,
+      "score_fisico": 77,
+      "score_mentale": 83,
+      "score_nutrizionale": 87,
+      "hrv_medio": 27.7,
+      "hrv4t_medio": 20.35,
+      "deep_sleep_pct": 18.3,
+      "ore_sonno_media": 7.35,
+      "sleep_score_medio": 74.6,
+      "peso": 75.2,
+      "sessioni_allenamento": 25,
+      "steps_medi": 9477,
+      "consistency_journal": 100,
+      "rating_medio": 3.55,
+      "mindfit_mfs": null,
+      "acqua_media_l": 2.5,
+      "compliance_vitamine_pct": 100
     }
   ]
 }
