@@ -1,39 +1,39 @@
 {
-  "mese": "Ottobre 2026",
-  "mese_precedente": "Settembre 2026",
-  "score_olistico": 82,
-  "score_fisico": 77,
-  "score_fisico_prec": 76,
-  "score_mentale": 83,
-  "score_mentale_prec": 79,
-  "score_nutrizionale": 87,
-  "score_nutrizionale_prec": 78,
-  "deep_sleep_pct": 18.3,
-  "deep_sleep_pct_prec": 17.7,
-  "alert_critico": "Recupero in calo per il quinto mese di fila: HRV4Training a 20.4ms (-27% vs baseline 28ms, minimo della serie mensile) con rMSSD in discesa per cinque settimane consecutive (22.8 → 21.4 → 20.6 → 19.9 → 17.8) e FC mattutina in salita a 63.3 bpm, a fronte di 25 sessioni contro un target di 20 e nessuna settimana di scarico. Deep sleep fermo al 18.3% (check-in; Aura 14%), quinto mese sotto il target 20-25%. Tired in 22 giorni su 31.",
-  "sintesi_ai": "Ottobre è stato il mese della disciplina piena e del corpo al limite. Tracking nutrizionale e journal al 100%, Calm in 29 giorni su 31, stretching risalito al 74% e 25 sessioni di allenamento (22 CrossFit e 3 tennis) contro le 20 di target. Il prezzo è nel recupero: l'rMSSD di HRV4Training scende per cinque settimane consecutive fino a 17.8ms, la FC mattutina sale a 63 bpm e Tired compare in 22 giorni su 31, senza la settimana di scarico raccomandata a settembre. Il deep sleep resta al 18.3% (Aura 14%), quinto mese sotto il 20%, e il protocollo Deep Sleep 14gg si ferma al giorno 13 senza un effetto misurabile. Sul piano mentale il filo conduttore è la tensione lavorativa vissuta come 'galleggiare', gestita con calma ma con irritabilità serale quando la stanchezza sale, e con i primi passi concreti verso nuove opzioni professionali. Score olistico 82/100, il migliore da giugno (+4 su settembre).",
-  "biocharge_medio": 81.5,
-  "hrv_medio": 27.7,
-  "hrv_medio_prec": 27.1,
-  "ore_sonno_media": 7.35,
-  "score_sonno_zepp": 74.6,
-  "hrv4t_medio": 20.35,
-  "hrv4t_hr_mattutino_medio": 63.33,
-  "hrv4t_recovery_points_medio": 6.59,
-  "hrv4t_muscle_soreness_medio": 4.33,
-  "hrv4t_fatigue_medio": 4.6,
-  "peso_fine_mese": 75.2,
-  "slancio_hume_medio": 78.7,
-  "score_hume_medio": 785.25,
+  "mese": "Novembre 2026",
+  "mese_precedente": "Ottobre 2026",
+  "score_olistico": 78,
+  "score_fisico": 82,
+  "score_fisico_prec": 77,
+  "score_mentale": 63,
+  "score_mentale_prec": 83,
+  "score_nutrizionale": 91,
+  "score_nutrizionale_prec": 87,
+  "deep_sleep_pct": 18.9,
+  "deep_sleep_pct_prec": 18.3,
+  "alert_critico": "Il mese si spezza il 17/11 con il licenziamento: rating medio 3.0 (ottobre 3.55; 3.5 prima del 17, 2.4 dopo, con due giorni a 1/5, primi del tracking), Calm presente solo fino al 14/11 e da allora Insecure/Low/Worried quasi ogni giorno. Il corpo non lo registra (biocharge 82.6%, HRV4T 24.1ms, +18% su ottobre), ma il deep sleep resta al 18.9% — sesto mese sotto il target 20-25% — e lo Score Hume scende al minimo storico (711 il 23/11, 733 il 30/11 contro i 785 di ottobre). Il rischio è un carico emotivo non elaborato che emerge in ritardo: il 29/11 'dentro sto malissimo e sento l'ansia che sale'.",
+  "sintesi_ai": "Novembre è un mese a due tempi. Fino al 16/11 prosegue la risalita di ottobre: rating 3.5, Calm in 9 giorni su 15, rMSSD HRV4T in recupero a 24.1ms (ottobre 20.4), corsa di 8 km sotto i 5 min/km il 15/11 e due app completate con Claude. Il 17/11 il licenziamento cambia il quadro: rating 1/5 per due giorni, poi 2-3/5, umore stabilmente Insecure/Low/Worried e Calm azzerato. La routine tiene — 24 sessioni, vitamine 28/28, stretching 18 giorni, proteine a 159g — e la rete di supporto (amici, ex colleghi, compagna, famiglia) è molto attiva, ma l'insicurezza di fondo non si scioglie e compare una calma 'ovattata' che il 25/11 e il 29/11 lui stesso mette in dubbio. Il corpo regge meglio della mente: recovery readiness 81, biocharge 83%, deep sleep 18.9% (Aura 14%). Il peso chiude a 76.8 kg (+1.6 su ottobre, da confermare con altre pesate). Score olistico 78/100 (-4): fisico 82 (+5) e nutrizionale 91 (+4) sostengono il risultato, mentale 63 (-20, pari al minimo di luglio).",
+  "biocharge_medio": 82.6,
+  "hrv_medio": 29.1,
+  "hrv_medio_prec": 27.7,
+  "ore_sonno_media": 7.33,
+  "score_sonno_zepp": 77.5,
+  "hrv4t_medio": 24.07,
+  "hrv4t_hr_mattutino_medio": 59.61,
+  "hrv4t_recovery_points_medio": 6.8,
+  "hrv4t_muscle_soreness_medio": 3.6,
+  "hrv4t_fatigue_medio": 4.28,
+  "peso_fine_mese": 76.8,
+  "slancio_hume_medio": 79.8,
+  "score_hume_medio": 751.4,
   "fatigue_prevalente": "Medio",
   "fatigue_score": 0,
   "sessioni_sport": [
     {
       "sport": "Crossfit",
-      "sessioni": 22,
-      "durata_totale": 1298.6,
-      "durata_media": 59.0,
-      "calorie_totali": 8932,
+      "sessioni": 20,
+      "durata_totale": 1239.4,
+      "durata_media": 62.0,
+      "calorie_totali": 7839,
       "fc_media": null,
       "fc_max": null,
       "note": "Tipo 130 Zepp"
@@ -41,162 +41,166 @@
     {
       "sport": "Tennis",
       "sessioni": 3,
-      "durata_totale": 188.6,
-      "durata_media": 62.9,
-      "calorie_totali": 1266,
+      "durata_totale": 199.3,
+      "durata_media": 66.4,
+      "calorie_totali": 1384,
       "fc_media": null,
       "fc_max": null,
-      "note": "Tipo 17 Zepp — 1/10, 15/10, 22/10 (il tennis del 29/10 nel journal non è registrato da Zepp)"
+      "note": "Tipo 17 Zepp — 5, 19 (doppio con CrossFit) e 26/11 (doppio)"
+    },
+    {
+      "sport": "Corsa",
+      "sessioni": 1,
+      "durata_totale": 39.5,
+      "durata_media": 39.5,
+      "calorie_totali": 499,
+      "fc_media": null,
+      "fc_max": null,
+      "note": "Tipo 1 Zepp — 15/11, 8 km sotto i 5 min/km"
     }
   ],
-  "sessioni_allenamento": 25,
+  "sessioni_allenamento": 24,
   "sessioni_allenamento_target": 20,
-  "steps_giorno_media": 9477,
-  "durata_allenamento_media": 59.5,
-  "durata_allenamento_totale": 1487.2,
-  "calorie_allenamento_totali": 10198,
+  "steps_giorno_media": 9334,
+  "durata_allenamento_media": 61.6,
+  "durata_allenamento_totale": 1478.2,
+  "calorie_allenamento_totali": 9722,
   "fc_media_allenamento": null,
   "fc_max_allenamento": null,
-  "habit_giorni_totali": 31,
+  "habit_giorni_totali": 28,
   "mood_tipo": [
     "pos",
+    "neu",
+    "neu",
+    "neu",
+    "pos",
+    "pos",
+    "pos",
+    "pos",
     "pos",
     "pos",
     "neu",
     "pos",
+    "pos",
+    "neu",
     "neu",
     "dif",
-    "pos",
-    "neu",
-    "pos",
-    "pos",
     "dif",
-    "neu",
-    "neu",
-    "pos",
-    "neu",
-    "neu",
-    "pos",
     "dif",
-    "neu",
     "neu",
     "neu",
     "dif",
     "neu",
-    "pos",
+    "neu",
+    "neu",
+    "neu",
+    "neu",
     "dif",
-    "pos",
-    "dif",
-    "pos",
-    "pos",
-    "pos"
+    "dif"
   ],
   "mood_giorni": [
     0.64,
+    0.48,
+    0.48,
+    0.48,
+    0.64,
     0.64,
     0.64,
     0.48,
     0.64,
     0.48,
-    0.48,
     0.64,
     0.48,
     0.64,
     0.64,
-    0.64,
     0.48,
-    0.48,
-    0.64,
-    0.48,
-    0.48,
-    0.64,
-    0.64,
+    0.16,
+    0.16,
+    0.32,
     0.48,
     0.48,
     0.48,
+    0.32,
+    0.32,
     0.48,
     0.48,
-    0.64,
     0.48,
-    0.64,
-    0.64,
-    0.64,
-    0.64,
-    0.64
+    0.48,
+    0.32
   ],
-  "mood_positivi": 14,
-  "mood_neutri": 11,
+  "mood_positivi": 9,
+  "mood_neutri": 13,
   "mood_difficili": 6,
-  "energia_mattutina_media": 3.06,
-  "rating_medio": 3.55,
-  "mood_prevalente": "Calm (29gg) / Tired (22gg) / Unhappy (2gg)",
+  "energia_mattutina_media": 3.07,
+  "rating_medio": 3.0,
+  "mood_prevalente": "Neutral (15/28gg) / Insecure (15/28gg) / Calm (9/28gg, tutti entro il 14/11) / Low (9gg) / Tired (8gg) / Worried (8gg)",
   "parole_frequenti": [
     {
       "parola": "lavoro",
       "tipo": "neu",
-      "peso": 4
+      "peso": 9
     },
     {
       "parola": "calma",
       "tipo": "pos",
-      "peso": 4
+      "peso": 9
     },
     {
       "parola": "famiglia",
       "tipo": "pos",
-      "peso": 4
+      "peso": 7
     },
     {
-      "parola": "riunioni",
-      "tipo": "neu",
-      "peso": 3
-    },
-    {
-      "parola": "bimbi",
+      "parola": "figli",
       "tipo": "pos",
-      "peso": 3
+      "peso": 9
     },
     {
-      "parola": "stanchezza",
+      "parola": "preoccupazione",
       "tipo": "dif",
-      "peso": 3
-    },
-    {
-      "parola": "allenamento",
-      "tipo": "pos",
-      "peso": 3
-    },
-    {
-      "parola": "Claude",
-      "tipo": "neu",
-      "peso": 3
+      "peso": 4
     },
     {
       "parola": "Federico",
       "tipo": "pos",
-      "peso": 2
-    },
-    {
-      "parola": "amici",
-      "tipo": "pos",
-      "peso": 2
-    },
-    {
-      "parola": "tensione",
-      "tipo": "dif",
-      "peso": 2
+      "peso": 4
     },
     {
       "parola": "nervosismo",
       "tipo": "dif",
+      "peso": 3
+    },
+    {
+      "parola": "licenziamento",
+      "tipo": "dif",
+      "peso": 2
+    },
+    {
+      "parola": "ansia",
+      "tipo": "dif",
+      "peso": 2
+    },
+    {
+      "parola": "paura",
+      "tipo": "dif",
+      "peso": 2
+    },
+    {
+      "parola": "shock",
+      "tipo": "dif",
+      "peso": 2
+    },
+    {
+      "parola": "futuro",
+      "tipo": "neu",
       "peso": 2
     }
   ],
-  "habit_vitamins": 31,
-  "habit_stretching": 23,
-  "habit_reading": 28,
-  "habit_fotografia": 0,
-  "habit_allenamento": 22,
+  "habit_vitamins": 28,
+  "habit_stretching": 18,
+  "habit_reading": 23,
+  "habit_fotografia": 2,
+  "habit_allenamento": 20,
   "habit_vitamins_ultimi7": [
     true,
     true,
@@ -209,19 +213,19 @@
   "habit_stretching_ultimi7": [
     true,
     true,
+    false,
     true,
-    true,
-    true,
-    true,
+    false,
+    false,
     true
   ],
   "habit_reading_ultimi7": [
     true,
-    false,
-    true,
     true,
     true,
     false,
+    false,
+    true,
     true
   ],
   "habit_fotografia_ultimi7": [
@@ -233,109 +237,98 @@
     false,
     false
   ],
-  "protocollo_attivo": "Nessuno attivo a fine mese — Stress 7gg completato (23-29/10); Deep Sleep 14gg fermo al giorno 13/14 (11/10)",
-  "protocollo_fase": "Stress 7gg 7/7 · Deep Sleep 14gg 13/14",
-  "sessioni_journal": 31,
-  "sessioni_journal_totali": 31,
-  "consistency_journal": 100,
-  "esercizio_prevalente": "Deep Sleep 14gg",
-  "protocollo_sessioni": [
-    {
-      "nome": "Deep Sleep 14gg",
-      "count": 11,
-      "pct": 61
-    },
-    {
-      "nome": "Stress 7gg",
-      "count": 7,
-      "pct": 39
-    }
-  ],
+  "protocollo_attivo": "Nessuno attivo",
+  "protocollo_fase": "Deep Sleep 14gg fermo al giorno 13 (11/10); Stress 7gg completato (29/10)",
+  "sessioni_journal": 28,
+  "sessioni_journal_totali": 30,
+  "consistency_journal": 93.3,
+  "esercizio_prevalente": "—",
+  "protocollo_sessioni": [],
   "mindfulness_delta_rating": null,
   "mindfit_mfs": null,
-  "mindfit_streak_max": null,
+  "mindfit_streak_max": 0,
   "mindfit_sessioni_mese": 0,
-  "mindfit_categoria_top": null,
-  "mindfit_protocollo_mese": "Nessuna sessione MindFit registrata in ottobre (0/31 giorni) — dopo le 2 sessioni isolate di settembre",
+  "mindfit_categoria_top": "—",
+  "mindfit_protocollo_mese": "Nessuna sessione MindFit registrata a novembre (0/30 giorni), dopo lo 0 di ottobre e le 2 sessioni isolate di settembre. Nessun protocollo Evening Reflection attivo.",
   "mindfit_correlazione_hrv": null,
   "mindfit_correlazione_deep_sleep": null,
-  "temi_mese": "Il tema centrale del mese è la tensione lavorativa vissuta come 'galleggiare': situazioni definite caotiche e spinose, una nottata quasi insonne (28/10) e la metafora della barca 'in balia delle onde' (23/10). Il controllo emotivo regge — riunioni a rischio portate a casa, calma come highlight del 12, 19, 27 e 29/10 — ma con una domanda aperta ('sono più maturo o semplicemente disilluso?', 1/10) e con i primi passi concreti: contatto con un ex collega (1/10), piano di chiamare ex collega e head hunter (24/10), un collega contento di lavorare con lui (23/10).\n\nLa stanchezza accumulata si paga la sera e in casa: irritabilità con i bimbi (4/10, 20/10, 21/10), nervosismo insolito il 26/10 dopo un allenamento pesante, attriti di coppia (15/10, 24/10), una mattina scontrosa con forte mal di testa (17/10) e un episodio di sindrome dell'impostore alla ricezione di un task (25/10). Lui stesso collega più volte il nervosismo alla stanchezza da allenamento.\n\nLe relazioni restano la ricarica principale: Federico e Cecilia (Lego, partita a carte, Halloween il 30/10), cene con amici, il pranzo giapponese in famiglia, un'ora e mezza dedicata a sé stesso (25/10) e, sul fronte atletico, il massimale di hang power snatch del 15/10.",
-  "temi_quote_1": "Sempre una barca in mezzo al mare in balia delle onde e della marea. Non sto andando da nessuna parte. Una cosa positiva? Mi godo il paesaggio",
-  "temi_quote_2": "Più che forza, oggi è stata una giornata calma",
-  "riflessioni_protocollo": "MindFit a zero in ottobre (0/31 giorni), dopo le 2 sessioni isolate di settembre: nessuna streak e nessun dato per correlazioni con HRV o deep sleep. L'attenzione si è spostata sui protocolli dentro Evening Reflection: Stress 7gg completato 7/7 (23-29/10; il 26/10 la mappa dello stress riporta 'si chiude lo stomaco e la mascella si stringe') e Deep Sleep 14gg fermo al giorno 13/14 (11/10). Il 12/10 non risultano log e il protocollo non è stato chiuso.\n\nNel Deep Sleep 14gg l'impressione del 8/10 ('miglioramento del deep sleep da quando seguo il protocollo') si regge sui primi giorni (20-22% tra l'1 e il 3/10, tre giorni consecutivi sopra 20%), ma il dato complessivo non mostra un effetto: 18.2% nei giorni del protocollo (1-11/10) contro 18.4% nei giorni successivi (12-31/10). Cosa manca: una settimana di scarico che dia al protocollo la possibilità di funzionare, e un aggancio fisso tra la sessione serale di Decompressione MindFit e le routine del protocollo.",
-  "riflessioni_quote": "Sono più maturo o sono semplicemente disilluso e lascio scivolare le cose addosso?",
-  "azioni_prioritarie": "Priorità 1: settimana di scarico a novembre (raccomandata già a settembre e non attuata): massimo 3 sessioni, niente doppi allenamenti. Obiettivo misurabile: rMSSD HRV4Training ≥ 25ms (ottobre 20.4ms, ultima settimana 17.8ms). Priorità 2: orari di sonno fissi anche nel weekend (deep sleep feriali 19.2% vs weekend 16.2%; Aura: venerdì a letto dopo mezzanotte, domenica sveglia alle 08:47). Priorità 3: nutrizione allineata all'obiettivo massa: delta medio -131 kcal con 24 giorni in deficit su 31 e proteine 133g vs target 160g (12 giorni con warning); reintegrare l'intra-workout (2 giorni vs 14 a settembre). Priorità 4: decidere se ripetere Deep Sleep 14gg o sostituirlo con un intervento su orari e ambiente (nessun effetto misurabile: 18.2% vs 18.4%). Priorità 5: spostare gli allenamenti più duri lontano dalle serate con i bimbi (irritabilità serale il 20, 21 e 26/10, dopo allenamenti duri). Priorità 6: calendarizzare i contatti già individuati per il fronte lavorativo (ex collega, head hunter) e decidere se mantenere Fotografia/Video nel tracking (0 giorni anche a ottobre).",
-  "kcal_medie_giornaliere": 2330,
+  "temi_mese": "Il mese ruota attorno a un evento: il licenziamento del 17/11, vissuto prima come dissociazione ('mi sembra di vedere la vita di un altro dall'esterno'), poi come shock (la 'più grande mazzata', 'la mia più grande paura') e infine come incertezza sul futuro, con il pensiero ricorrente 'cosa mi succederà adesso'. Prima, la prima settimana aveva avuto il proprio picco di tensione il 3-4/11 per un problema con un progetto Claude (fuga di dati e perdita economica), rientrato in 48 ore.\n\nLa risposta è fatta di azione e di rete: CV in aggiornamento dal 19/11, telefonate con ex colleghi, ex capa, un contatto in un fondo di private equity, avvocati, chiamate quasi quotidiane con amici, serate di confronto con mamma e compagna. Allenamento, vitamine e lettura restano intatti; 4 riunioni di lavoro gestite bene il 27/11. Il divario tra cosa fa e come si valuta (rating 2-3/5 con giornate piene di azioni) è il pattern che le riflessioni AI segnalano più volte.\n\nLa famiglia è la fonte principale di ricarica: l'albero di Natale con i figli (21/11), l'abbraccio di Federico prima di dormire (26/11), serate di musica e disegno con i bimbi (30/11). A fine mese la calma esterna convive con un'ansia che 'sale' (29/11).",
+  "temi_quote_1": "Non ho ancora realizzato cosa sia successo e quali siano le implicazioni?",
+  "temi_quote_2": "Anche se dentro sto malissimo e sento l'ansia che sale",
+  "riflessioni_protocollo": "MindFit: 0 sessioni a novembre (0/30 giorni), secondo mese consecutivo senza pratica, proprio nel mese di maggiore carico emotivo. Mental Fitness Score non calcolabile; correlazioni con HRV e deep sleep non calcolabili.\n\nProtocolli Evening Reflection: nessuno attivo. Deep Sleep 14gg è fermo al giorno 13 (11/10) senza effetto misurabile; Stress 7gg è stato completato il 29/10. In novembre la regolazione emotiva è stata affidata alla rete di supporto e all'allenamento, non a una pratica strutturata.\n\nLe riflessioni AI giornaliere indicano due segnali da tenere d'occhio: il 17/11 una dissociazione emotiva (sistema nervoso che si protegge) e il 27/11 il rischio che la stabilità apparente diventi anestetizzante.",
+  "riflessioni_quote": "Sono riuscito a gestire e mantenere la calma nonostante del nervosismo e timore",
+  "azioni_prioritarie": "Priorità 1: dare una struttura all'elaborazione emotiva del licenziamento — ripetere il protocollo Stress 7gg (completato a ottobre) o riprendere MindFit Decompressione serale (3-8 min), perché dal 17/11 non c'è alcuna pratica di regolazione e il 29/11 l'ansia sale. Priorità 2: trasformare la ricerca lavoro in un piano a cadenza fissa (2-3 azioni a settimana: CV, ex capa, head hunter, contatto private equity), così il pensiero 'cosa mi succederà' ha un contenitore. Priorità 3: fissare gli orari di sonno anche nel weekend (Aura: sabato 23:36→08:24, domenica 00:19→08:07; venerdì la notte più corta a 6h26) per portare il deep sleep da 18.9% verso il 20-25%. Priorità 4: ripesarsi 3 volte nella prima settimana di dicembre (76.8 kg l'ultima pesata contro una media mensile di 75.4) prima di cambiare il piano nutrizionale; intanto reintegrare l'intra-workout (0 giorni su 27). Priorità 5: tenere 4-5 sessioni a settimana ma monitorare la prestazione (limiti tecnici il 25/11, tennis 'maluccio' il 26/11) e l'infortunio dell'11/11. Priorità 6: allineare export NutriTrack e Nutrition Log (29 contro 27 giorni; kcal 2360 contro 2535).",
+  "kcal_medie_giornaliere": 2535,
   "kcal_target": 2500,
-  "delta_calorico_medio": -131,
-  "giorni_surplus": 7,
-  "giorni_deficit": 24,
-  "giorni_nutrizione_totali": 31,
-  "proteine_medie": 133,
+  "delta_calorico_medio": 35,
+  "giorni_surplus": 16,
+  "giorni_deficit": 11,
+  "giorni_nutrizione_totali": 27,
+  "proteine_medie": 159,
   "proteine_target": 160,
-  "giorni_warning_proteine": 12,
+  "giorni_warning_proteine": 3,
   "giorni_pasto_libero": 3,
-  "consistency_nutrizione": 100,
+  "consistency_nutrizione": 90.0,
   "piano_prevalente": "Bulk Allenamento",
   "piani_distribuzione": [
     {
       "nome": "Bulk Allenamento",
-      "giorni": 21,
-      "pct": 68,
-      "note": "prevalente (su 31 record Notion)"
+      "giorni": 19,
+      "pct": 70,
+      "note": "prevalente (su 27 record Notion)"
     },
     {
       "nome": "Bulk Riposo",
-      "giorni": 7,
-      "pct": 23,
+      "giorni": 5,
+      "pct": 19,
       "note": ""
     },
     {
       "nome": "Riposo",
       "giorni": 2,
-      "pct": 6,
+      "pct": 7,
       "note": ""
     },
     {
       "nome": "Standard",
       "giorni": 1,
-      "pct": 3,
+      "pct": 4,
       "note": ""
     }
   ],
   "acqua_media_l": 2.5,
-  "giorni_idratazione_sotto_soglia": 3,
-  "creatina_giorni": 30,
-  "pre_workout_giorni": 20,
-  "intra_workout_giorni": 2,
-  "compliance_vitamine_pct": 100,
+  "giorni_idratazione_sotto_soglia": 5,
+  "creatina_giorni": 24,
+  "pre_workout_giorni": 19,
+  "intra_workout_giorni": 0,
+  "compliance_vitamine_pct": 93,
   "vitamine_dettaglio": [
     {
       "nome": "Vitamine (generale)",
-      "giorni": 31,
-      "pct": 100
+      "giorni": 27,
+      "pct": 93
     },
     {
       "nome": "Vitamina D",
-      "giorni": 18,
-      "pct": 58
+      "giorni": 15,
+      "pct": 56
     },
     {
       "nome": "Omega 3",
-      "giorni": 29,
-      "pct": 94
+      "giorni": 26,
+      "pct": 96
     },
     {
       "nome": "Spirulina",
-      "giorni": 31,
-      "pct": 100
+      "giorni": 25,
+      "pct": 93
     },
     {
       "nome": "Multi PRZ",
-      "giorni": 31,
+      "giorni": 27,
       "pct": 100
     }
   ],
-  "carboidrati_medi": 322,
-  "grassi_medi": 55
+  "carboidrati_medi": 356,
+  "grassi_medi": 52
 }
