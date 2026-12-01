@@ -99,6 +99,26 @@
       "mindfit_mfs": null,
       "acqua_media_l": 2.5,
       "compliance_vitamine_pct": 100
+    },
+    {
+      "mese": "Novembre 2026",
+      "score_olistico": 78,
+      "score_fisico": 82,
+      "score_mentale": 63,
+      "score_nutrizionale": 91,
+      "hrv_medio": 29.1,
+      "hrv4t_medio": 24.07,
+      "deep_sleep_pct": 18.9,
+      "ore_sonno_media": 7.33,
+      "sleep_score_medio": 77.5,
+      "peso": 76.8,
+      "sessioni_allenamento": 24,
+      "steps_medi": 9334,
+      "consistency_journal": 93.3,
+      "rating_medio": 3.0,
+      "mindfit_mfs": null,
+      "acqua_media_l": 2.5,
+      "compliance_vitamine_pct": 93
     }
   ]
 }
